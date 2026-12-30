@@ -13,7 +13,7 @@ Featured Engineering Portfolio → **[`MCdevm/EE-Portfolio-Supaming`](https://gi
 | Smart Warehouse (3-Node MCU) | LM317T DC Supply (Home-Etched PCB) | 1D/2D Sampling & Aliasing (MATLAB) |
 | :---: | :---: | :---: |
 | <a href="https://github.com/MCdevm/EE-Portfolio-Supaming/tree/main/01-smart-warehouse-smp"><img src="https://raw.githubusercontent.com/MCdevm/EE-Portfolio-Supaming/main/01-smart-warehouse-smp/hardware_photos/04_Node1_TFT_RFID_MQ2_Security_Setup.jpg" width="260" alt="Smart Warehouse Node 1" /></a> | <a href="https://github.com/MCdevm/EE-Portfolio-Supaming/tree/main/02-adjustable-dc-rectifier-pcb"><img src="https://raw.githubusercontent.com/MCdevm/EE-Portfolio-Supaming/main/02-adjustable-dc-rectifier-pcb/figures/06_finished_enclosure_load_test_16v.jpg" width="260" alt="LM317T PCB Load Test" /></a> | <a href="https://github.com/MCdevm/EE-Portfolio-Supaming/tree/main/03-matlab-sampling-aliasing"><img src="https://raw.githubusercontent.com/MCdevm/EE-Portfolio-Supaming/main/03-matlab-sampling-aliasing/figures/03_1d_dft_fft_spectrum_4cases.png" width="260" alt="MATLAB 1D DFT Spectrum" /></a> |
-| `ESP32-S3 / ESP32 / Uno · MQTT · YOLOv8` | `OrCAD/PSpice · FeCl3 PCB · 1.27–17.3V DC` | `MATLAB 2024a · DTFT/DFT · 2D-DFT` |
+| `ESP32-S3 / Uno · MQTT · YOLOv8` | `OrCAD/PSpice · FeCl3 PCB · 17.3V` | `MATLAB 2024a · DTFT/DFT · 2D-DFT` |
 
 ---
 
